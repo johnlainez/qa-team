@@ -1,0 +1,17 @@
+{
+  "name": "qa-team",
+  "version": "0.4.0",
+  "description": "A three-role AI QA team plus a team lead: Test Manager plans functional and UAT tests from project documents, Software Tester executes them in the browser and writes the user manual, and Test Automation Engineer builds a Playwright TypeScript Page Object Model framework that you run, fixes the errors you report, and builds the execution report from your results.",
+  "author": {
+    "name": "John Emmanuel Lainez"
+  },
+  "keywords": [
+    "qa",
+    "testing",
+    "uat",
+    "playwright",
+    "test-automation",
+    "page-object-model",
+    "user-manual"
+  ]
+}
